@@ -2,11 +2,13 @@
 
 A responsive **Weather Forecast App** built with **React.js** that provides real-time weather updates using the **OpenWeather API**. Users can view current weather, hourly forecasts, and a 5-day forecast for any city or their current location.
 
+Live : [atmopeek](https://atmopeek.vercel.app/)
+
 ---
 
 ## 📸 Screenshot
 
-![Weather Forecast Screenshot](./1a53fde4-5c4f-44a6-a4ba-9defcfd38255.png)
+![Weather Forecast Screenshot](public/atmopeek.png)
 
 ---
 
@@ -108,7 +110,12 @@ GET https://api.openweathermap.org/data/2.5/forecast?q={city name}&appid={API ke
 
 ```
 weather-forecast-app/
+├── app/
+│   ├── App.css
+│   ├── App.jsx
+│   └── main.jsx
 ├── public/
+│   ├── atmopeek.png
 ├── src/
 │   ├── components/
 │   │   ├── CurrentWeather.jsx
@@ -120,10 +127,6 @@ weather-forecast-app/
 │   │   │   └── weatherUtils.jsx
 │   │   └── icons/
 │   │       └── WeatherIcons.jsx
-├── app/
-│   ├── App.css
-│   ├── App.jsx
-│   └── main.jsx
 ├── .env
 ├── .gitignore
 ├── eslint.config.js
